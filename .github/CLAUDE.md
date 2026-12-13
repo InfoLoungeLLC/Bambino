@@ -14,15 +14,17 @@
 
 ## 構成
 
-3つのページがあり、それぞれ対応するSassエントリポイントを持つ:
+4つのページがあり、Sassエントリポイントは3つ:
 
-- `scss/style.scss` → `css/style.css` (トップページ: `index.html`)
-- `scss/style-shop.scss` → `css/style-shop.css` (通販ページ: `shop.html`)
-- `scss/style-takeout.scss` → `css/style-takeout.css` (テイクアウトページ: `takeout.html`)
+- `scss/style.scss` → `css/style.css` (トップページ: `index.html`。店舗情報は `#info`)
+- `scss/style-takeout.scss` → `css/style-takeout.css` (テイクアウト: `takeout.html`、メニュー・宴会コース: `menu.html` で共用)
+- `scss/style-recruit.scss` → `css/style-recruit.css` (求人: `recruit.html`)
 
-共通Sassパーシャル: `_mixins.scss`(ブレークポイント/レスポンシブ)、`_colors.scss`、`_common.scss`(共通レイアウト)。ページ固有パーシャル: `_index.scss`、`_shop.scss`、`_takeout.scss`。
+共通Sassパーシャル: `_mixins.scss`(ブレークポイント/レスポンシブ)、`_colors.scss`、`_common.scss`(共通レイアウト)。ページ固有パーシャル: `_index.scss`、`_takeout.scss`、`_recruit.scss`。
 
-画像はビューポート別に分離: `images_pc/`(デスクトップ用）と `images_sp/`（モバイル用）。
+画像はビューポート別に分離: `images_pc/`(デスクトップ用）と `images_sp/`（モバイル用）。新しい料理写真は `images_pc/` に最大1000pxのJPEGで置き、PC・スマホ共通で使う（例: `takeout-*.jpg`、`menu-*.jpg`）。
+
+お店から受け取った素材（チラシ、メニューPDF、元写真）は `tmp/` に置く。`tmp/` は .gitignore 済みで、公開しない。
 
 ## 規約
 
