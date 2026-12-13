@@ -11,7 +11,10 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "htmlhint": "^1.0.0",
-    "sass": "^1.99.0"
+    "htmlhint": "^1.9.2",
+    "sass": "^1.109.0"
+  },
+  "overrides": {
+    "glob": "^14.0.9"
   }
 }
