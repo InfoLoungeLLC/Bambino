@@ -1059,3 +1059,177 @@
     }
   }
 }
+/*--------------------------------------------------------------
+  5.renewal（おすすめ枠の文字・ページリンク・地図と連絡先）
+-------------------------------------------------------------- */
+.main {
+  .parallel-title__text {
+    display: inline-block;
+    margin: 0 8%;
+    color: $white;
+    font-family: ヒラギノ明朝 Pro, serif;
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 1.4;
+    text-align: center;
+    @include media-Mobile {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    small {
+      display: block;
+      font-size: 15px;
+      letter-spacing: 0.1em;
+    }
+  }
+
+  .parallel-title__en {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    opacity: 0.8;
+  }
+
+  a:has(> .main-sec__box-parallel--order),
+  a:has(> .main-sec__box-parallel--takeout) {
+    text-decoration: none;
+  }
+
+  .main-sec__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    width: 90%;
+    max-width: 874px;
+    margin: 60px auto;
+
+    a {
+      flex: 1 1 180px;
+      max-width: 300px;
+      padding: 16px 10px;
+      border: 3px solid $green;
+      border-radius: 40px;
+      background-color: $white;
+      color: $darkgreen;
+      font-family: ヒラギノ明朝 Pro, serif;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+    }
+  }
+
+  .main-sec__access {
+    width: 90%;
+    max-width: 874px;
+    margin: 0 auto 60px;
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 360px;
+      border: 0;
+      @include media-Mobile {
+        height: 260px;
+      }
+    }
+  }
+
+  .main-sec__access-list {
+    display: grid;
+    grid-template-columns: 7em 1fr;
+    margin: 24px 0 0;
+    font-family: ヒラギノ明朝 Pro, serif;
+    font-size: 18px;
+    color: $green;
+    line-height: 1.7;
+
+    dt,
+    dd {
+      margin: 0;
+      padding: 12px 0;
+      border-bottom: 1px solid $gray;
+    }
+
+    dt {
+      font-weight: 600;
+      color: $darkgreen;
+    }
+
+    a {
+      color: $darkgreen;
+      font-weight: 600;
+    }
+  }
+
+  .main-sec__access-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+
+    a {
+      flex: 1 1 200px;
+      padding: 16px 10px;
+      border-radius: 40px;
+      background-color: $darkgreen;
+      color: $white;
+      font-family: ヒラギノ明朝 Pro, serif;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+    }
+  }
+}
+
+.main {
+  .main-sec__reserve-title {
+    margin: 32px 0 12px;
+    color: $darkgreen;
+    font-family: ヒラギノ明朝 Pro, serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .main-sec__reserve-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    a {
+      flex: 1 1 140px;
+      padding: 14px 8px;
+      border: 3px solid $green;
+      border-radius: 40px;
+      background-color: $white;
+      color: $darkgreen;
+      font-family: ヒラギノ明朝 Pro, serif;
+      font-size: 17px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+    }
+  }
+}
+
+.main .main-sec__exterior {
+  max-width: 320px;
+  margin: 24px auto 0;
+  text-align: center;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    color: $green;
+    font-family: ヒラギノ明朝 Pro, serif;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,265 @@
+/*--------------------------------------------------------------
+  求人ページ（明るく親しみやすい配色）
+-------------------------------------------------------------- */
+$recruit-bg: #fff8ec;
+$recruit-orange: #f28c28;
+$recruit-text: #4a3b35;
+
+.recruit {
+  margin: 0;
+  padding-bottom: 72px;
+  background-color: $recruit-bg;
+  color: $recruit-text;
+  @include fontFamilyBase;
+  line-height: 1.8;
+  @include media-768 {
+    padding-bottom: 0;
+  }
+}
+
+.recruit-header {
+  position: relative;
+
+  &__logo {
+    display: block;
+    padding: 12px 16px;
+    background-color: $white;
+
+    img {
+      width: 210px;
+      height: auto;
+    }
+  }
+}
+
+.recruit-hero {
+  position: relative;
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 70vw;
+    max-height: 560px;
+    object-fit: cover;
+    filter: brightness(0.7);
+  }
+
+  &__text {
+    position: absolute;
+    left: 50%;
+    bottom: 8%;
+    width: 88%;
+    max-width: 640px;
+    transform: translateX(-50%);
+    color: $white;
+    text-align: center;
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.4;
+      @include media-768 {
+        font-size: 40px;
+      }
+    }
+
+    p {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      @include media-768 {
+        font-size: 17px;
+      }
+    }
+  }
+
+  &__label {
+    display: inline-block;
+    margin-bottom: 10px !important;
+    padding: 2px 14px;
+    border-radius: 20px;
+    background-color: $recruit-orange;
+    letter-spacing: 0.2em;
+  }
+}
+
+.recruit-main {
+  width: 92%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+.recruit-card {
+  margin-bottom: 28px;
+  padding: 28px 22px;
+  border-top: 8px solid $recruit-orange;
+  border-radius: 16px;
+  background-color: $white;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+
+  h2 {
+    margin: 0 0 18px;
+    font-size: 24px;
+    text-align: center;
+
+    span {
+      color: $recruit-orange;
+    }
+  }
+
+  p {
+    margin: 0 0 12px;
+  }
+
+  &--green {
+    border-top-color: $green;
+
+    h2 span {
+      color: $green;
+    }
+  }
+
+  &--apply {
+    border-top-color: $red;
+    text-align: center;
+  }
+}
+
+.recruit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background-color: #fdecd8;
+    color: #b35b00;
+    font-size: 14px;
+    font-weight: 600;
+  }
+}
+
+.recruit-table {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  margin: 0;
+
+  dt,
+  dd {
+    margin: 0;
+    padding: 12px 0;
+    border-bottom: 1px dashed #e8d9c4;
+  }
+
+  dt {
+    font-weight: 600;
+    color: $recruit-orange;
+  }
+
+  strong {
+    font-size: 24px;
+    color: $red;
+  }
+}
+
+.recruit-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.recruit-btn {
+  display: block;
+  padding: 16px 10px;
+  border-radius: 40px;
+  color: $white;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.4;
+
+  span {
+    display: block;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+
+  &--tel {
+    background-color: $red;
+  }
+
+  &--insta {
+    background-color: $green;
+  }
+}
+
+.recruit-note {
+  font-size: 14px;
+}
+
+.recruit-fixed {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  @include media-768 {
+    display: none;
+  }
+
+  a {
+    flex: 1;
+    padding: 12px 4px;
+    border-radius: 30px;
+    background-color: $red;
+    color: $white;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    & + a {
+      background-color: $recruit-orange;
+    }
+  }
+}
+
+.recruit-footer {
+  padding: 20px 0;
+  background-color: $darkgreen;
+  color: $white;
+  text-align: center;
+  font-size: 14px;
+
+  p {
+    margin: 4px 0;
+  }
+
+  a {
+    color: $white;
+  }
+}
+
+.recruit-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+
+  img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}

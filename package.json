@@ -5,8 +5,8 @@
   "main": "index.html",
   "scripts": {
     "test": "htmlhint **/*.html",
-    "build:css": "sass --style=compressed --source-map scss/style.scss:css/style.css scss/style-shop.scss:css/style-shop.css scss/style-takeout.scss:css/style-takeout.css",
-    "watch:css": "sass --watch --style=compressed --source-map scss/style.scss:css/style.css scss/style-shop.scss:css/style-shop.css scss/style-takeout.scss:css/style-takeout.css"
+    "build:css": "sass --style=compressed --source-map scss/style.scss:css/style.css scss/style-recruit.scss:css/style-recruit.css scss/style-takeout.scss:css/style-takeout.css",
+    "watch:css": "sass --watch --style=compressed --source-map scss/style.scss:css/style.css scss/style-recruit.scss:css/style-recruit.css scss/style-takeout.scss:css/style-takeout.css"
   },
   "author": "",
   "license": "",
