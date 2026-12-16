@@ -724,3 +724,21 @@
     padding-left: 0;
   }
 }
+
+.main .main-sec__description .main-sec__reserve-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  a {
+    flex: 1 1 120px;
+    padding: 12px 8px;
+    border: 2px solid $darkred;
+    border-radius: 33px;
+    color: $darkred;
+    font-family: ヒラギノ角ゴ Pro, serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}
