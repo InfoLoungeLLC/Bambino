@@ -1215,3 +1215,21 @@
     }
   }
 }
+
+.main .main-sec__exterior {
+  max-width: 320px;
+  margin: 24px auto 0;
+  text-align: center;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    color: $green;
+    font-family: ヒラギノ明朝 Pro, serif;
+    font-size: 15px;
+  }
+}

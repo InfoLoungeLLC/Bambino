@@ -742,3 +742,17 @@
     text-decoration: none;
   }
 }
+
+.main .main-sec__description .main-sec__gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  width: 90%;
+  margin: 10px auto 0;
+
+  img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+}
