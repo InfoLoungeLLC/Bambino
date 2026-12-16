@@ -756,3 +756,8 @@
     object-fit: cover;
   }
 }
+
+// 宴会コースの最後の枠と、その下の予約ボタンの間をあける
+.main .main-sec__description .main-sec__plan + .main-sec__order {
+  margin-top: 36px;
+}
