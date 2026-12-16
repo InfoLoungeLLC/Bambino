@@ -526,3 +526,99 @@
     }
   }
 }
+/*--------------------------------------------------------------
+4.takeout menu parts（ご注文方法・事前予約ラベル・価格リスト）
+-------------------------------------------------------------- */
+.main .main-sec__description {
+  .main-sec__center {
+    display: block;
+    width: 90%;
+    max-width: none;
+    margin: 13px auto 0;
+    text-align: center;
+  }
+
+  .main-sec__reserve {
+    display: inline-block;
+    padding: 2px 12px;
+    border: 2px solid $darkred;
+    border-radius: 4px;
+    color: $darkred;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .main-sec__order {
+    width: 90%;
+    max-width: 560px;
+    margin: 0 auto;
+
+    .main-sec__order-lead {
+      display: block;
+      width: 100%;
+      max-width: none;
+      margin: 0 0 20px;
+      text-align: center;
+    }
+  }
+
+  .main-sec__order-btn {
+    display: block;
+    margin: 0 auto 14px;
+    padding: 14px 10px;
+    border-radius: 33px;
+    background-color: $darkred;
+    color: $white;
+    font-family: ヒラギノ角ゴ Pro, serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    word-break: break-all;
+
+    &--instagram {
+      background-color: $darkgreen;
+    }
+  }
+
+  .main-sec__order-notes {
+    margin: 20px 0 0;
+    padding-left: 1.2em;
+    text-align: left;
+    font-family: ヒラギノ角ゴ Pro, serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $brown;
+    line-height: 1.8;
+
+    li {
+      margin-bottom: 8px;
+    }
+  }
+
+  .main-sec__price-list {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    width: 90%;
+    max-width: 560px;
+    margin: 0 auto;
+    font-family: ヒラギノ角ゴ Pro, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: $brown;
+    text-align: left;
+
+    dt,
+    dd {
+      margin: 0;
+      padding: 10px 0;
+      border-bottom: 1px dotted $brown;
+    }
+
+    dd {
+      padding-left: 16px;
+      color: $darkred;
+      text-align: right;
+    }
+  }
+}
